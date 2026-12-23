@@ -6,4 +6,4 @@
 
 Entry for the make.fun bounty "The Funniest One-Line Excuse Your Washing
 Machine Gave for Eating One Sock". Running `main.ts` writes the one-line
-entry (144 characters) to `/output/entry.txt`.
+entry (131 characters) to `/output/entry.txt`.
